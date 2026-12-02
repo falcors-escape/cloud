@@ -1,0 +1,13 @@
+Cloud lab  [Start date: 12/1/2026]
+
+Progress:
+1) Secured the root account with a complex password and enabled MFA
+2) Used IAM to create users and groups
+3) Controlled access management with AWS-managed policies and group-based permissions
+4) Implemented security architecture by separating administrative responsibilities (identity-admin, finops-admin and platform-engineer users)
+5) Credential management with Bitwarden, unique passwords and console sign-in URLs
+6) Implemented resource governance with consitent tagging conventions
+7) Monthly budgets and cost management configured under the finops user
+8) Identifyed missing permissions that blocked the finops-admin user from sending email notifications in the budget creation process
+
+
