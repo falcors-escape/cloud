@@ -1,0 +1,133 @@
+Essential tooling for different phases of the cloud journey. 
+
+Cloud core workstation tooling
+
+1) Git
+Purpose: Version control for infrastructure, scripts and configuration
+Priority: Essential
+2) Bash
+Purpose: Shell scripting and system automation
+Priority: Essential
+3) AWS CLI v2
+Purpose: Interact with AWS services from the command line
+Priority: Essential
+4) Terraform
+Purpose: Provision and manage infrastructure as code
+Priority: Essential
+5) Python 3
+Purpose: Develop automation scripts and cloud integration
+Priority: Essential
+6) pip/venv
+Purpose: Manage Python packages and isolated environments
+Priority: Essential
+7) jq
+Purpose: Parse and manipulate JSON output
+Priority: High
+8) curl
+Purpose: Interact with HTTP endpoints and APIs
+Priority: Essential
+9)OpenSSH
+Purpose: Secure remote system administration
+Priority: Essential
+10) Make
+Purpose: Standardize repetitive development and automation tasks
+Priority: High
+
+AWS Authentication and Administration
+
+1) AWS CLi v2: Primary itnerface for AWS administration and authentication
+2) AWS STS: Obtain temporary security credentials and assume IAM roles
+3) IAM Identity Center: Centralize human access and authenticate using temporary credentials
+4) Boto3: AWS SDK for developing Python-based automation
+5) Session Manager Plugin: Establish remote sessions to appropriately configured EC2 instances through AWS Systems Manager
+6) AWS SAM CLI: Develop, test and deploy serverless applications
+
+Infrastructure as Code and configuration management
+
+1) Terraform: Declarative infrastructure provisioning
+2) Ansible: Configuration management and system automation
+3) Packet: Build reusable machine images, including AWS AMI
+4) TFLint: Identify Terraform configuration issues
+5) Checkov: Scan infrastructure code for security misconfigurations
+6) terraform-docs: Generate documentation for TErraform modules
+7) Terragrunt: MAnage complex Terraform configurations and environments
+8) OpenTofu: Open-source alternative to Terraform
+
+Containers and Kubernetes
+
+1) Docker: Build, distribute and run containers
+2) Podman: Daemonless container management with rootless capabilities
+3) Docker Compose: Define and run multi-container applications
+4) kubectl: Manage Kubernetes clusters
+5) Helm: Package and deploy Kubernetes applications
+6) Kustomize: Customize Kubernetes manifests
+7) kind: RUn local Kubernetes clusters using containers
+8) eskctl: Create and manage Amazon EKS clusters
+9) K9s: Terminal-based Kubernetes management interface
+10) Arge CD: Declarative GitOps-based Kubernetes deployments
+
+CI/CD and software delivery
+
+1) GitHub cli: Manage GitHub repositories, pull requests and workflow
+2) GitHub Actions: Automate testing, infrastructure provisioning and deployments
+3) Jenkins: Build and manage self-hosted CI/CD pipelines
+4) pre-commit: Automatically validate code before commiting
+5) ShellCheck: Identify errors and unsafe practices in shells cripts
+6) shfmt: Standardize shell script formatting
+7) pytest: Test Python automation code
+8) Bats: test Bash Scripts
+
+SRE and Observability
+
+1) Amazon CloudWatch: AWS native metrics, logs, alarms and dashboards
+2) AWS CloudTrail: Audit AWS API actively
+3) Prometheus: Collect and query operational metrics
+4) Grafana: Visualize metrics and oeprational data
+5) Alertmanager: Manage and route operational alerts
+6) Loki: Aggregate and query application logs
+7) OpenTelemetry: Collect standardized metrics, logs and traces
+8) Jaeger: Distributed application tracing
+9) k6: Application load and performance testing
+
+Security and Troubleshooting
+
+1) Trivy: Scan containers, dependencies and infrastructure configurations
+2) Gitleaks: Detect exposed secrets in Git repositories
+3) SOPS: Encrypt sensitive configuration files
+4) HashiCorp Vault: Centralized secrets management
+5) AWS Secrets Manager: Manage applciation and infrastructure secrets in AWS
+6) iperf3: Measure network throughput
+7) mtr: Diagnose network routing and connectivity
+8) openssl: Inspect certs, encryption and TLS connections
+9) ss: Inspect network sockets and connections
+
+
+Phase 1: Cloud Engineering workstation
+
+1) Install AWS CLI v2
+Command ran: aws --version
+aws-cli/2.27.0 Python/3.12.11 Linux/6.12.0-124.20.1.el10_1.x86_64 source/x86_64.rhel.10
+"core_workstation_tooling.txt" 121L, 4484B (DONE)
+
+2) Configure temporary AWS authentication. Understand its configuration directory, establish secure authentication and execute AWS API command from workstation.
+
+a) To check the permissions to sign in to the CLI with console credentials you must check from the IAM management account (identity-admin) and verify if the SignInLocalDevelopmentAccess is included in the permissions applied to the group that the platform-engineer account is in. 
+	PowerUserAccess does NOT include the SIgnInLocalDevelopmentAccess. This policy must be attached to the group that the platform-engineer user is in through the identity-admin account.
+b) once the policy is attached to the appropriate group run:
+	 aws login --profile cloud-lab command 
+c) once logged in, run this command to get basic info
+ 	aws sts get-caller-identity --profile cloud-lab
+
+3) Verify Installation of Terraform
+4) Verify Installation of PYthon3
+5) Verify installation of pip and venv
+6) Install Boto3
+7) Install jq
+8) Install yq
+9) Install GitHub CLI
+10) Install ShellCheck
+11) Install shfmt
+12) Install TFLint
+
+
+aws-cli/2.27.0 Python/3.12.11 Linux/6.12.0-124.20.1.el10_1.x86_64 source/x86_64.rhel.10

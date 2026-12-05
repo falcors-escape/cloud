@@ -1,0 +1,17 @@
+Phase 1: IAM (Users, groups, policies, roles and authentication)
+	done 12/2/2026
+Phase 2: FInOps (Budgets, billing, cost allocation and tagging)
+	done 12/3/2026
+Phase 3: Networking (VPCs, subents, CIDR, routing, security groups and NACLs)
+	In progress 12/4/2026
+Phase 4: Compute (EC2, AMIs, instance types and System Manager)
+Phase 5: Storage (EBS, S3, EFS, snapshots and lifecycle policies)
+Phase 6: Monitoring (CloudWatch, CloudTrail and AWS Config)
+Phase 7: Security (KMS, Secretes Manager and security auditing)
+Phase 8: Identity Center (SSO, permission sets and centralized access)
+Phase 9: Infrastructure as Code (Terraform, state management and resuable modules)
+Phase 10: DevOps (CI/CD, Git, OIDS, and automated provisioning)
+Phase 11: Containers (ECR, ECS, and EKS)
+Phase 12: Cloud Governance (Organizations, SCPs and multi-account architecture)
+
+
